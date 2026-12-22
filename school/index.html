@@ -99,13 +99,15 @@
             cursor: pointer;
             overflow: hidden;
             border-radius: 12px;
+            aspect-ratio: 4 / 5;
         }
 
         .img-card img {
             transition: transform 0.4s ease;
+            display: block;
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            object-fit: contain;
         }
 
         .img-card:hover img {
@@ -209,49 +211,49 @@
         <!-- Gallery Grid -->
         <section class="py-16 px-gutter bg-surface-container-lowest">
             <div class="max-w-[1200px] mx-auto">
-                <div class="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5" id="gallery">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" id="gallery">
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(0)">
+                    <div class="img-card glass-card" onclick="openLightbox(0)">
                         <img src="0.jpg" alt="Poster and Flyer Design 1" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(1)">
+                    <div class="img-card glass-card" onclick="openLightbox(1)">
                         <img src="1.jpg" alt="Poster and Flyer Design 2" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(2)">
+                    <div class="img-card glass-card" onclick="openLightbox(2)">
                         <img src="3.jpg" alt="Poster and Flyer Design 4" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(3)">
+                    <div class="img-card glass-card" onclick="openLightbox(3)">
                         <img src="4.jpg" alt="Poster and Flyer Design 5" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(4)">
+                    <div class="img-card glass-card" onclick="openLightbox(4)">
                         <img src="6.jpg" alt="Poster and Flyer Design 7" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(5)">
+                    <div class="img-card glass-card" onclick="openLightbox(5)">
                         <img src="7.jpg" alt="Poster and Flyer Design 8" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(6)">
+                    <div class="img-card glass-card" onclick="openLightbox(6)">
                         <img src="9.jpeg" alt="Poster and Flyer Design 10" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(7)">
+                    <div class="img-card glass-card" onclick="openLightbox(7)">
                         <img src="10.jpeg" alt="Poster and Flyer Design 11" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(8)">
+                    <div class="img-card glass-card" onclick="openLightbox(8)">
                         <img src="2.jpg" alt="Poster and Flyer Design 3" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(9)">
+                    <div class="img-card glass-card" onclick="openLightbox(9)">
                         <img src="5.jpeg" alt="Poster and Flyer Design 6" loading="lazy" />
                     </div>
 
-                    <div class="img-card glass-card break-inside-avoid mb-5" onclick="openLightbox(10)">
+                    <div class="img-card glass-card" onclick="openLightbox(10)">
                         <img src="8.jpeg" alt="Poster and Flyer Design 9" loading="lazy" />
                     </div>
 
